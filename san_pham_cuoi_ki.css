@@ -3,9 +3,12 @@
     padding:0;
 }
 header{
+    padding: 20px;
     background-color: rgb(225, 252, 243);
     display:flex;
     align-items: center;
+    justify-content: space-around;
+    gap: 12px;
 }
 /*kích thước logo*/
 #logo{
@@ -21,6 +24,8 @@ nav{
 }
 nav div{
     display: flex;
+    justify-content: space-around;
+    gap: 8px;
     align-items: flex-end;
 }
 /* logo thanh nav*/
@@ -43,7 +48,8 @@ a{
     height: 28px;
     padding: 0 5px;
 }
-#tim-kiem input{
+#tim-kiem input,
+#lua-chon{
     border: none;
     outline: none;
     background: transparent;
@@ -56,6 +62,39 @@ a{
     mix-blend-mode: multiply;
 }
 /*select*/
+#khung-vai-tro{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid grey;
+    border-radius: 10px;
+    max-width: 240px;
+    min-width: 0;
+    min-height: 24px;
+    padding: 4px 8px;
+    white-space: nowrap;
+}
+/*avata*/
+#khung-avata{
+    display:flex;
+    align-items: center;
+    gap: 7px;
+}
+#avata{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    object-fit: contain;
+}
+/*nút đăng bài*/
+#dang-bai{
+    background-color: aquamarine;
+    border-radius: 8px;
+    max-width: 100px;
+    min-width: 0;
+    min-height: 24px;
+    padding: 4px 8px;
+}
 body {
     background-color: #f0f2f5;
     color: #1c1e21;
