@@ -63,5 +63,120 @@
             </select>
         </div>
     </header>
+    <!-- bố cục chính 3 cột-->
+     <main class="khung-chinh">
+        <!-- cột giữa ( bảng tin )-->
+         <section class="cot-giua">
+            <!-- khung tạo bài viết -->
+             <div class="the-noi-dung">
+                <h3 class="tieu-de-the">TẠO BÀI THẢO LUẬN / CHIA SẺ</h3>
+                <input type="text" id="tieuDeBaiViet" class="o-nhap-tieu-de" placeholder="Tiêu đề bài viết hoặc tài liệu..."/>
+                <textarea id="noiDungBaiViet" class="o-nhap-noi-dung" placeholder="Nội dung chia sẻ...đính kèm liên kết ảnh/video/tài liệu"></textarea>
+
+                <div class="chan-khung-soan">
+                    <div class="cong-cu-soan">
+                        <select id="chuDeBaiViet" class="hop-chon-cong-cu">
+                            <option value="Lập trình Web">Select topic</option>
+                            <option value="Lập trình Web">Lập trình Web</option>
+                            <option value="Cơ sở dữ liệu">Cơ sở dữ liệu</option>
+                            <option value="Toán giải tích">Toán giải tích</option>
+                            <option value="Toán rời rạc">Toán rời rạc</option>
+                        </select>
+
+                        <select id="cheDoBaiViet" class="hop-chon-cong-cu">
+                            <option value="Công khai">🌐 Công khai</option>
+                            <option value="Bạn bè">👥 Bạn bè</option>
+                            <option value="chỉ mình tôi">🔒Chỉ mình tôi</option>
+                        </select>
+
+                        <button type="button" class="nut-cong-cu" onclick="nhapLienKetDinhKem()">
+                            <span>📎</span> <span id="nhanDinhKem">Attach URL</span>
+                        </button>
+                    </div>
+
+                    <button type="button" class="nut-chinh" onclick="taoBaiVietMoi()">Đăng bài</button>
+                </div>
+             </div>
+
+             <!-- Danh sách bài viết-->
+              <div id="danhSachBaiViet">
+                <!-- Bài viết 1-->
+                 <article class="the-noi-dung the-bai-viet" data-chu-de="Lập trình Web">
+                    <div class="dau-bai-viet">
+                        <div class="thong-tin-tac-gia">
+                            <div class="anh-dai-dien-vua">👨🏽‍🎓</div>
+                            <div>
+                                <div class="ten-tac-gia">Trần Minh Đức</div>
+                                <div class="thong-tin-phu">
+                                    <span>2 giờ trước</span> • <span>🌐</span> <span>Công khai</span>
+                                </div>
+                             </div>
+                        </div>
+                        <span class="nhan-chu-de">Lập trình Web</span>
+                    </div>
+
+                    <h2 class="tieu-de-bai-viet">[Tài liệu] Tổng hợp trang trình chiếu bài giảng & bài tập lập trình web tuần</h2>
+                    <p class="noi-dung-bai-viet">Đây là bộ tài liệu ôn tập cấu trúc trang, xử lý sự kiện và lưu trữ cục bộ trên trình duyệt cho môn lập trình Web. Có đính kèm tệp nén mã nguồn mẫu cho mọi người tham khảo.</p>
+
+                    <div class="hop-dinh-kem">
+                        <i data-lucide="paperclip" size="15"></i>
+                        <span>Tai_lieu_lap_trinh_Web.zip (3.5 MB) • <a href="#" onclick="event.preventDefault(); alert('Đang tải xuống Tai_lieu_Lap_trinh_Web.zip...')">[Tải về]</a></span>
+                    </div>
+
+                    <div class="hanh-dong-bai-viet">
+                        <button class="nut-hanh-dong" onclick="batTatThich(this, 24)">
+                            <span>👍</span> Thích (<span>24</span>)
+                        </button>
+                        <button class="nut-hanh-dong">
+                            <span>💬</span> Bình luận (5)
+                        </button>
+                        <button class="nut-hanh-dong" onclick="alert('Đã lưu bài viết!')">
+                          <span>🔖</span> Lưu  
+                        </button>
+                        <button class="nut-hanh-dong" onclick="alert('Đã gửi báo cáo tới kiểm duyệt viên.')">
+                            <span>⚠️</span> Báo cáo
+                        </button>
+                    </div>
+
+                    <div class="khung-binh-luan-mau">
+                        <strong>Lê Hoài Nam:</strong> Tài liệu trực quan, dễ nhìn lắm bạn ơi!
+                    </div>
+                 </article>
+
+                 <!-- Bài viết 2 -->
+                  <article class="the-noi-dung the-bai-viet" data-chu-de="Toán rời rạc">
+                    <div class="dau-bai-viet">
+                        <div class="thong-tin-tac-gia">
+                            <div class="anh-dai-dien-vua nen-hong">👩🏻‍🎓</div>
+                            <div>
+                                <div class="ten-tac-gia">Nguyễn Thị Hoa</div>
+                                <div class="thong-tin-phu">
+                                    <span>4 giờ trước</span> • <span>👥</span> <span>Bạn bè</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="nhan-chu-de">Toán rời rạc</span>
+                    </div>
+                    <h2 class="tieu-de-bai-viet">Nhờ giải đáp bài tập đồ thị Euler & Hamilton</h2>
+                    <p class="noi-dung-bai-viet">Ai có cách giải bài 3 trong đề cương nhanh không ạ, mình đang bị vướng chỗ tìm chu trình...</p>
+
+                    <div class="hanh-dong-bai-viet">
+                        <button class="nut-hanh-dong" onclick="batTatThich(this, 8)">
+                            <span>👍</span> Thích (<span>8</span>)
+                        </button>
+                        <button class="nut-hanh-dong">
+                            <span>💬</span> Bình luận (3)
+                        </button>
+                        <button class="nut-hanh-dong" onclick="alert('Đã lưu bài viết!')">
+                            <span>🔖</span> Lưu
+                        </button>
+                        <button class="nut-hanh-dong" onclick="alert('Đã gửi báo cáo tới kiểm duyệt viên.')">
+                            <span>⚠️</span> Bảnh cáo
+                        </button>
+                    </div>
+                  </article>
+                </div>
+            </section>
+     </main>
 </body>
 </html>
