@@ -76,25 +76,42 @@
                 <div class="chan-khung-soan">
                     <div class="cong-cu-soan">
                         <select id="chuDeBaiViet" class="hop-chon-cong-cu">
-                            <option value="Lập trình Web">Select topic</option>
+                            <option value="">Select topic</option>
                             <option value="Lập trình Web">Lập trình Web</option>
                             <option value="Cơ sở dữ liệu">Cơ sở dữ liệu</option>
                             <option value="Toán giải tích">Toán giải tích</option>
                             <option value="Toán rời rạc">Toán rời rạc</option>
                         </select>
 
-                        <select id="cheDoBaiViet" class="hop-chon-cong-cu">
-                            <option value="Công khai">🌐 Công khai</option>
-                            <option value="Bạn bè">👥 Bạn bè</option>
-                            <option value="chỉ mình tôi">🔒Chỉ mình tôi</option>
-                        </select>
+                        <div class="hop-che-do">
+                            <div id="nutMoCheDo" class="nut-cong-cu">
+                                <img id="anhCheDo" src="photo/logo_cong_khai.jpg">
+                                <span id="chuCheDo">Công Khai</span>
+                                <span class="mui-ten">⌄</span>
+                            </div>
+                            <div id="menuCheDo" class="menu-che-do">
+                                <div class="muc-che-do" data-img="photo/logo_cong_khai.jpg" data-text="Công khai">
+                                    <img src="photo/logo_cong_khai.jpg" alt="">
+                                    <span>Công Khai</span>
+                                </div>
+                                <div class="muc-che-do" data-img="photo/logo_ban_be.jpg" data-text="Bạn bè">
+                                    <img src="photo/logo_ban_be.jpg" alt="">
+                                    <span>Bạn bè</span>
+                                </div>
+                                <div class=" muc-che-do" data-img="photo/logo_ca_nhanf.jpg" data-text="Chỉ mình tôi">
+                                    <img src="photo/logo_ca_nhanf.jpg" alt="">
+                                    <span>Chỉ mình tôi</span>
+                                </div>
+                            </div>
+                        </div>
 
-                        <button type="button" class="nut-cong-cu" onclick="nhapLienKetDinhKem()">
-                            <span>📎</span> <span id="nhanDinhKem">Attach URL</span>
-                        </button>
+                        <div id="nutDinhKem" class="nut-cong-cu">
+                            <img src="photo/logo_lien_ket.jpg" alt="">
+                            <span>Attach URL</span>
+                        </div>
                     </div>
 
-                    <button type="button" class="nut-chinh" onclick="taoBaiVietMoi()">Đăng bài</button>
+                    <button type="button" id="nutDangBai" class="nut-chinh">Đăng bài</button>
                 </div>
              </div>
 
@@ -104,11 +121,13 @@
                  <article class="the-noi-dung the-bai-viet" data-chu-de="Lập trình Web">
                     <div class="dau-bai-viet">
                         <div class="thong-tin-tac-gia">
-                            <div class="anh-dai-dien-vua">👨🏽‍🎓</div>
+                            <img src="photo/logo_avatar_nam.jpg" alt="Avatar">
                             <div>
                                 <div class="ten-tac-gia">Trần Minh Đức</div>
                                 <div class="thong-tin-phu">
-                                    <span>2 giờ trước</span> • <span>🌐</span> <span>Công khai</span>
+                                    <span>2 giờ trước •</span>
+                                    <img src="photo/logo_cong_khai.jpg" alt="">
+                                    <a>Công khai</a>
                                 </div>
                              </div>
                         </div>
@@ -119,23 +138,27 @@
                     <p class="noi-dung-bai-viet">Đây là bộ tài liệu ôn tập cấu trúc trang, xử lý sự kiện và lưu trữ cục bộ trên trình duyệt cho môn lập trình Web. Có đính kèm tệp nén mã nguồn mẫu cho mọi người tham khảo.</p>
 
                     <div class="hop-dinh-kem">
-                        <i data-lucide="paperclip" size="15"></i>
-                        <span>Tai_lieu_lap_trinh_Web.zip (3.5 MB) • <a href="#" onclick="event.preventDefault(); alert('Đang tải xuống Tai_lieu_Lap_trinh_Web.zip...')">[Tải về]</a></span>
+                        <img src="photo/logo_lien_ket.jpg" alt="">
+                        <span>Tai_lieu_lap_trinh_Web.zip (3.5 MB) • <a href="#" class="link-tai-ve">[Tải về]</a></span>
                     </div>
 
                     <div class="hanh-dong-bai-viet">
-                        <button class="nut-hanh-dong" onclick="batTatThich(this, 24)">
-                            <span>👍</span> Thích (<span>24</span>)
-                        </button>
-                        <button class="nut-hanh-dong">
-                            <span>💬</span> Bình luận (5)
-                        </button>
-                        <button class="nut-hanh-dong" onclick="alert('Đã lưu bài viết!')">
-                          <span>🔖</span> Lưu  
-                        </button>
-                        <button class="nut-hanh-dong" onclick="alert('Đã gửi báo cáo tới kiểm duyệt viên.')">
-                            <span>⚠️</span> Báo cáo
-                        </button>
+                     <div class="nut-icon nut-thich" >
+                        <img src="photo/icon_like.jpg" alt="">
+                        <a>Thích (<span>24</span>)</a>
+                     </div>  
+                     <div class="nut-icon nut-binh-luan">
+                        <img src="photo/_logo_comment.jpg">
+                        <a>Bình luận (<span>5</span>)</a>
+                     </div>
+                     <div class="nut-icon nut-luu">
+                        <img src="photo/logo_save.jpg">
+                        <a>Lưu</a>
+                     </div>
+                     <div class="nut-icon nut-bao-cao">
+                        <img src="photo/logo_canh_bao.jpg">
+                        <a>Báo cáo</a>
+                     </div>
                     </div>
 
                     <div class="khung-binh-luan-mau">
@@ -147,11 +170,13 @@
                   <article class="the-noi-dung the-bai-viet" data-chu-de="Toán rời rạc">
                     <div class="dau-bai-viet">
                         <div class="thong-tin-tac-gia">
-                            <div class="anh-dai-dien-vua nen-hong">👩🏻‍🎓</div>
+                            <img src="photo/logo_avatar_nu.jpg" alt="Avatar">
                             <div>
                                 <div class="ten-tac-gia">Nguyễn Thị Hoa</div>
                                 <div class="thong-tin-phu">
-                                    <span>4 giờ trước</span> • <span>👥</span> <span>Bạn bè</span>
+                                    <span>4 giờ trước • </span>
+                                    <img src="photo/logo_ban_be.jpg" alt="">
+                                    <a>Bạn bè</a>
                                 </div>
                             </div>
                         </div>
@@ -161,19 +186,23 @@
                     <p class="noi-dung-bai-viet">Ai có cách giải bài 3 trong đề cương nhanh không ạ, mình đang bị vướng chỗ tìm chu trình...</p>
 
                     <div class="hanh-dong-bai-viet">
-                        <button class="nut-hanh-dong" onclick="batTatThich(this, 8)">
-                            <span>👍</span> Thích (<span>8</span>)
-                        </button>
-                        <button class="nut-hanh-dong">
-                            <span>💬</span> Bình luận (3)
-                        </button>
-                        <button class="nut-hanh-dong" onclick="alert('Đã lưu bài viết!')">
-                            <span>🔖</span> Lưu
-                        </button>
-                        <button class="nut-hanh-dong" onclick="alert('Đã gửi báo cáo tới kiểm duyệt viên.')">
-                            <span>⚠️</span> Bảnh cáo
-                        </button>
-                    </div>
+                        <div class="nut-icon nut-thich">
+                        <img src="photo/icon_like.jpg" alt="">
+                        <a>Thích (<span>8</span>)</a>
+                        </div>
+                        <div class="nut-icon nut-binh-luan">
+                            <img src="photo/_logo_comment.jpg" alt="">
+                            <a>Bình luận (<span>3</span>)</a>
+                        </div>
+                        <div class="nut-icon nut-luu">
+                            <img src="photo/logo_save.jpg" alt="">
+                            <a>Lưu</a>
+                        </div>
+                        <div class="nut-icon nut-bao-cao">
+                            <img src="photo/logo_canh_bao.jpg" alt="">
+                            <a>Báo cáo</a>
+                        </div>
+                     </div>
                   </article>
                 </div>
             </section>
