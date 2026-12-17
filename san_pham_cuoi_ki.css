@@ -5,7 +5,6 @@
 }
 header{
     padding: 20px;
-    background-color: rgb(225, 252, 243);
     display:flex;
     align-items: center;
     justify-content: space-around;
@@ -49,7 +48,7 @@ a{
     border-radius: 999px;
     max-width: 240px;
     min-width: 0;
-    height: 28px;
+    min-height: 30px;
     padding: 0 5px;
 }
 #tim-kiem input,
@@ -99,6 +98,15 @@ a{
     min-height: 24px;
     padding: 4px 8px;
 }
+/* trạng thái nút bấm */
+header nav div:hover{
+    background-color: #334155;
+    color: white;
+    border-radius: 5px;
+    margin:4px;
+    padding: 4px;
+}
+
 body {
     background-color: #f0f2f5;
     color: #1c1e21;
